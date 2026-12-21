@@ -1,0 +1,26 @@
+[
+  {
+    "title": "buy milk",
+    "done": false
+  },
+  {
+    "title": "study python",
+    "done": true
+  },
+  {
+    "title": "walk the dog",
+    "done": false
+  },
+  {
+    "title": "cook dinner",
+    "done": false
+  },
+  {
+    "title": "go to the gym",
+    "done": false
+  },
+  {
+    "title": "call mom",
+    "done": false
+  }
+]
